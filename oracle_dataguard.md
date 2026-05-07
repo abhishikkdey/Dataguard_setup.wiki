@@ -8,3 +8,5 @@ setting up static ip address in primary vm primary db = whale_standby 192.168.56
 
 <img width="866" height="605" alt="image" src="https://github.com/user-attachments/assets/471dca71-bd12-4fe3-ab95-c7a001db1e30" />
 
+
+
