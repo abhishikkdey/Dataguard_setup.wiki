@@ -28,7 +28,11 @@ setting up static ip address in primary vm primary db = whale_standby 192.168.56
 <img width="534" height="119" alt="image" src="https://github.com/user-attachments/assets/5beeea72-5386-4177-aae5-ce40265dab0d" />
 
 
+ ALTER DATABASE ADD STANDBY LOGFILE THREAD 1 GROUP 4 ('/u01/app/oracle/oradata/whale/standby_redo04.log') SIZE 200M;
 
+ ALTER DATABASE ADD STANDBY LOGFILE THREAD 1 GROUP 5 ('/u01/app/oracle/oradata/whale/standby_redo05.log') SIZE 200M;
+
+ ALTER DATABASE ADD STANDBY LOGFILE THREAD 1 GROUP 6 ('/u01/app/oracle/oradata/whale/standby_redo06.log') SIZE 200M;
 
 
 
