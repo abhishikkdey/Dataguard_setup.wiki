@@ -14,6 +14,14 @@ setting up static ip address in primary vm primary db = whale_standby 192.168.56
 
 <img width="726" height="249" alt="image" src="https://github.com/user-attachments/assets/1a97c470-58ef-434d-bdbb-5467566d8cdc" />
 
+<img width="576" height="137" alt="image" src="https://github.com/user-attachments/assets/465fcd6a-1b23-4f2f-b13b-0db4974015fa" />
+
+# 'ALTER DATABASE FORCE LOGGING;'
+
+# 'ALTER SYSTEM SET STANDBY_FILE_MANAGEMENT=MANUAL scope=both;'
+
+
+
 
 
 
