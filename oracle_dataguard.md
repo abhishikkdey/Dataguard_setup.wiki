@@ -35,6 +35,11 @@ setting up static ip address in primary vm primary db = whale_standby 192.168.56
  ALTER DATABASE ADD STANDBY LOGFILE THREAD 1 GROUP 6 ('/u01/app/oracle/oradata/whale/standby_redo06.log') SIZE 200M;
 
 
+'alter system set LOG_ARCHIVE_DEST_2='SERVICE=whales NOAFFIRM SYNC VALID_FOR=(ONLINE_LOGFILES,PRIMARY_ROLE) DB_UNIQUE_NAME=whales';'
+
+
+
+
 
 
 
