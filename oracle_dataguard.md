@@ -39,6 +39,12 @@ setting up static ip address in primary vm primary db = whale_standby 192.168.56
 
 'alter system set LOG_ARCHIVE_CONFIG='DG_CONFIG=(whale,whales)';'
 
+'alter system set LOG_ARCHIVE_MAX_PROCESSES=30;'
+
+'alter system set REMOTE_LOGIN_PASSWORDFILE=exclusive scope=spfile;'
+
+
+
 
 
 
