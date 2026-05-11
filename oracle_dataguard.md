@@ -44,6 +44,8 @@ setting up static ip address in primary vm primary db = whale_standby 192.168.56
 'alter system set REMOTE_LOGIN_PASSWORDFILE=exclusive scope=spfile;'
 
 
+<img width="497" height="301" alt="image" src="https://github.com/user-attachments/assets/dd700a56-f64a-4a35-a02b-913b42983f92" />
+
 
 
 
