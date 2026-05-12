@@ -52,6 +52,12 @@ setting up static ip address in primary vm primary db = whale_standby 192.168.56
 
 <img width="706" height="132" alt="image" src="https://github.com/user-attachments/assets/943139a9-5a13-440f-84fd-fe425c7da3db" />
 
+# primary database take the backup
+
+# send the pasword file to standby dbs location
+
+scp orapwwhale oracle@192.168.56.11:/u01/app/oracle/product/19.0.0/dbhome_1/dbs
+
 
 
 
