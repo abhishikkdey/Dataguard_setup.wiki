@@ -58,6 +58,10 @@ setting up static ip address in primary vm primary db = whale_standby 192.168.56
 
 scp orapwwhale oracle@192.168.56.11:/u01/app/oracle/product/19.0.0/dbhome_1/dbs
 
+vi initwhales.ora
+
+*.db_name='whale'
+
 
 
 
