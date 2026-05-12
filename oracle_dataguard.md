@@ -62,6 +62,11 @@ scp orapwwhale oracle@192.168.56.11:/u01/app/oracle/product/19.0.0/dbhome_1/dbs
 
 *.db_name='whale'
 
+ mkdir -p  /u01/app/oracle/admin/whales/adump
+  mkdir -p  /u01/app/oracle/oradata/whale
+  mkdir -p  /u01/app/oracle/fast_recovery_area/whale
+  mkdir -p  /u01/app/oracle/fast_recovery_area/whales
+
 
 
 
