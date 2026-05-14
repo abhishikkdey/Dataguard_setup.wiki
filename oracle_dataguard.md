@@ -69,6 +69,9 @@ scp orapwwhale oracle@192.168.56.11:/u01/app/oracle/product/19.0.0/dbhome_1/dbs
   mkdir -p  /u01/app/oracle/fast_recovery_area/whales
 
 
+<img width="758" height="239" alt="image" src="https://github.com/user-attachments/assets/ffb9f944-817a-4f77-8ef1-5f8d4803bcdd" />
+
+
 
 
 
