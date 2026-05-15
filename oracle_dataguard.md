@@ -71,6 +71,8 @@ scp orapwwhale oracle@192.168.56.11:/u01/app/oracle/product/19.0.0/dbhome_1/dbs
 
 <img width="758" height="239" alt="image" src="https://github.com/user-attachments/assets/ffb9f944-817a-4f77-8ef1-5f8d4803bcdd" />
 
+<img width="659" height="103" alt="image" src="https://github.com/user-attachments/assets/b1131e8e-e2a9-4fd0-92ab-f0ed6e464587" />
+
 
 
 
