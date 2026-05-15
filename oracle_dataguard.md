@@ -75,6 +75,10 @@ scp orapwwhale oracle@192.168.56.11:/u01/app/oracle/product/19.0.0/dbhome_1/dbs
 
 <img width="676" height="115" alt="image" src="https://github.com/user-attachments/assets/4a688b2d-6353-4efc-ae84-6cd31682c8bc" />
 
+## ' recover managed  standby database disconnect from session;'
+
+Media recovery complete
+
 
 
 
