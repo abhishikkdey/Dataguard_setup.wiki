@@ -85,7 +85,25 @@ Media recovery complete
 
 
 
+ALTER SYSTEM SET LOG_ARCHIVE_DEST_2=' ';
 
+# this cancel oracle redo log tarnafer to dest2
+
+## Oracle removes that destination configuration.
+Meaning:
+
+redo shipping to standby stops
+DEST_2 becomes empty
+Data Guard transport for that destination is disabled
+Common use cases
+
+DBA may use it when:
+
+Removing standby database
+Reconfiguring Data Guard
+Troubleshooting redo transport issue
+Switching to another standby
+Temporarily stopping redo shipping
 
 
 
