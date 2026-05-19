@@ -105,6 +105,9 @@ Troubleshooting redo transport issue
 Switching to another standby
 Temporarily stopping redo shipping
 
+<img width="728" height="310" alt="image" src="https://github.com/user-attachments/assets/749ccfdc-a730-4adb-bfd7-91b974a84c3d" />
+
+
 
 
 
