@@ -79,6 +79,11 @@ scp orapwwhale oracle@192.168.56.11:/u01/app/oracle/product/19.0.0/dbhome_1/dbs
 
 Media recovery complete
 
+<img width="1213" height="320" alt="image" src="https://github.com/user-attachments/assets/3e279ad2-e9c1-4230-a1d1-0e1b0efa95fd" />
+
+<img width="704" height="257" alt="image" src="https://github.com/user-attachments/assets/b249e583-9a12-4d8e-afd2-4334917c039e" />
+
+
 
 
 
