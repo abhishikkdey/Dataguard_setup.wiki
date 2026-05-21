@@ -14,5 +14,13 @@
 
 'cd /u01/app/oracle/product/19.0.0/dbhome_1/network/admin/'
 
+'ALTER SYSTEM SET LOCAL_LISTENER='(ADDRESS=(PROTOCOL=TCP)(HOST=192.168.56.10)(PORT=1521))' SCOPE=BOTH;'
+
+<img width="999" height="387" alt="image" src="https://github.com/user-attachments/assets/311fb39d-c962-4ea8-91cc-916d2a3a8fdd" />
+
+<img width="977" height="373" alt="image" src="https://github.com/user-attachments/assets/714c4873-2eac-4f81-96ba-8ecb1b80c1cf" />
+
+
+
 
 
