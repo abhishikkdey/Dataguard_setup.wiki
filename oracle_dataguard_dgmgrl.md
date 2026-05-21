@@ -21,6 +21,13 @@
 <img width="977" height="373" alt="image" src="https://github.com/user-attachments/assets/714c4873-2eac-4f81-96ba-8ecb1b80c1cf" />
 
 
+'create configuration whale as primary database is whale connect identifier is whale;'
+
+'add database whales as connect identifier is whales maintained as physical;' (in primary)
+
+<img width="389" height="254" alt="image" src="https://github.com/user-attachments/assets/ddf13666-7ebc-401a-b30c-d18f574a8656" />
+
+
 
 
 
